@@ -1,0 +1,98 @@
+.nf-header {
+  /* full-bleed even inside the centered #root */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 130px;
+  padding: 0 140px;
+
+  /* dark overlay over a poster background — put your image in src/assets/bg.jpg
+     and replace the last layer with: url('./assets/bg.jpg') center / cover no-repeat */
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.55) 100%),
+    #141414;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.nf-logo {
+  color: #e50914;
+  font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  font-size: 46px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1;
+  text-decoration: none;
+  transform: scaleY(1.15);
+  user-select: none;
+}
+
+.nf-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nf-lang {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.nf-lang-icon {
+  position: absolute;
+  left: 12px;
+  pointer-events: none;
+}
+
+.nf-lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 32px;
+  padding: 0 36px 0 34px;
+  color: #fff;
+  font-size: 16px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath fill='white' d='M0 0h10L5 6z'/%3E%3C/svg%3E")
+      no-repeat right 14px center,
+    rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(128, 128, 128, 0.7);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nf-lang-select option {
+  color: #000;
+}
+
+.nf-signin {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 16px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #e50914;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.nf-signin:hover {
+  background: #c11119;
+}
+
+@media (max-width: 960px) {
+  .nf-header {
+    height: 88px;
+    padding: 0 24px;
+  }
+  .nf-logo {
+    font-size: 32px;
+  }
+}
